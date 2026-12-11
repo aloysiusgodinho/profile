@@ -384,20 +384,8 @@ details p {
 
 .photos svg {
   background:#fff}
-.headshot {
-  width:clamp(88px,8.4vw,128px);
-  flex:none;
-  aspect-ratio:1;
-  position:relative;
-  overflow:hidden;
-  border-radius:0;
-  box-shadow:0 0 0 4px white,0 6px 18px #173e7620}
-.headshot img {
-  position:absolute;
-  width:112.74%;
-  height:auto;
-  left:-10.24%;
-  top:-12.86%}
+
+
 .art:before {
   pointer-events:none}
 
@@ -405,8 +393,7 @@ details p {
   .art {
   height:auto;
   margin:32px auto 15px}
-.headshot {
-  width:clamp(68px,19vw,106px)}
+
 }
 
 .identity {
